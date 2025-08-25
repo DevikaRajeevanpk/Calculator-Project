@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>Film Name</th>
+            <th>Release Date</th>
+            <th>Director Name</th>
+            <th>Delatil view</th>
+            <th>update view</th>
+            <th>Delete</th>
+        </tr>
+        {% for i in data %}
+        <tr>
+            <td>{{i.film_name}}</td>
+            <td>{{i.release_date}}</td>
+            <td>{{i.director_name}}</td>
+            <td><a href="http://127.0.0.1:8000/Detail/{{i.id}}">Detail view</a></td>
+            <td><a href="http://127.0.0.1:8000/filmupdate/{{i.id}}">Update view</a></td>
+            <td><a href="">Delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

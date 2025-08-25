@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>Multiply</h1>
+        <form method="post">{% csrf_token %}
+            <label>Enter the first number</label>
+            <input type="number" name="num1" value="{{num1}}"><br><br>
+            <label>Enter the second number</label>
+            <input type="number" name="num2" value="{{num2}}"><br><br>
+            <input type="submit" value="ans">
+            <button type="submit" value="ans">ANSWER</button> <br><br>
+        </form>
+        <label>Answer</label>
+        <input type="number" value="{{ans}}"><br><br>
+        <!-- {{ans}} -->
+        <a href="http://127.0.0.1:8000/index/">Back to home</a> 
+    </center>         
+    
+</body>
+</html>
+
